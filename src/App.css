@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080808;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    radial-gradient(circle at 50% 20%, #252525, #080808 55%);
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.tag,
+.small-title {
+  color: #aaa;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(45px, 7vw, 85px);
+  line-height: 1;
+  margin-bottom: 30px;
+}
+
+h1 span {
+  color: #8b7cff;
+}
+
+.description {
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: auto;
+}
+
+.button,
+.join button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover,
+.join button:hover {
+  transform: translateY(-3px);
+}
+
+.section {
+  padding: 100px 10%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h2,
+.join h2 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+.section-text {
+  color: #aaa;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 50px 10% 100px;
+}
+
+.card {
+  padding: 35px;
+  border: 1px solid #292929;
+  border-radius: 20px;
+  background: #101010;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #555;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.card p {
+  color: #999;
+  line-height: 1.6;
+}
+
+.join {
+  text-align: center;
+  padding: 110px 20px;
+  background: #101010;
+}
+
+.join p:not(.small-title) {
+  color: #999;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #666;
+  border-top: 1px solid #222;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .section {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .section h2,
+  .join h2 {
+    font-size: 32px;
+  }
+}
